@@ -37,17 +37,19 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
 
 •	Project planning <br>
         Gantt Chart? 
+
 •	Selection of development tool <br>
        
-        Netbeans IDE 
+        1. Netbeans IDE 
         The IDE is where most developers spend the majority of their day working. It serves as a combination code 
         editor and debugging interface. The IDE is also an integration point for many other types of tools. 
         
-        GitHub
+        2. GitHub
         GitHub provides a Web-based graphical interface. It is also provide access control and several collaboration 
         features such as wikis. 
 
 •	Progress of project <br>
+
 •	Program design <br>
         Flowchart & Pseudocode
 •	Issues encountered and solutions <br>
