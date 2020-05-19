@@ -8,6 +8,25 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
                  3. Norfarhana Hanim Binti Hairudin (17184077) 
                  4. Ahmad Izzman bin Mohd Sharfuddin (17066700) 
 
+Role and contribution of each member : 
+
+/***
+\begin{table}[]
+\centering
+\caption{My caption}
+\label{my-label}
+\begin{tabular}{|l|l|l|}
+\hline
+\textbf{Team Role} & \textbf{Responsibility}  & \textbf{Task Assigned to} \\ \hline
+Team Leader     & Manages and lead a group project    & Ahmad Afiq Mohd Fikri \\ \hline
+Software Developer     & Designing, implementig and managing the programs of the project & Ahmad Izzman Mohd Sharfuddin, Nur Farahin Al Latiff   \\ \hline
+Software Tester    & Performing automated and manual tests to make sure the software created is fit for purpose & Nur Fatin Najihah Yaakop\\ \hline
+Document controller    & Managing time of development process and review the documentation & Norfarhana Hanim Hairudin\\ \hline
+
+
+\end{tabular}
+\end{table}
+***/
 •	Project planning <br>
         Gantt Chart? 
 •	Selection of development tool <br>
