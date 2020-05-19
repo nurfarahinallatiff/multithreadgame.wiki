@@ -7,6 +7,16 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
                  2. Nur Farahin Binti Al Latiff (17172226) 
                  3. Norfarhana Hanim Binti Hairudin (17184077) 
                  4. Ahmad Izzman bin Mohd Sharfuddin (17066700) 
+<table>
+  <tr>
+    <th>Team Role</th>
+    <th>Responsibility</th>
+  </tr>
+  <tr>
+    <td>January</td>
+    <td>$100</td>
+  </tr>
+</table>
 
 
 
