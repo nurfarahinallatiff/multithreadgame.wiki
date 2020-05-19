@@ -1,12 +1,12 @@
 Welcome to the multithreadgame wiki!
 
 Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br><br>
-•	Group/team formation, responsibility and contribution of each member
-        Team Leader: Ahmad Afiq Mohd Fikri (17109606)
-        Members: 1. Nur Fatin Najihah Yaakop (17193387) 
-                 2. Nur Farahin Binti Al Latiff (17172226) 
-                 3. Norfarhana Hanim Binti Hairudin (17184077) 
-                 4. Ahmad Izzman bin Mohd Sharfuddin (17066700) 
+•	Group/team formation, responsibility and contribution of each member <br><br>
+        Team Leader: <br> Ahmad Afiq Mohd Fikri (17109606) <br><br>
+        Members:<br> 1. Nur Fatin Najihah Yaakop (17193387) <br>
+                 2. Nur Farahin Binti Al Latiff (17172226) <br>
+                 3. Norfarhana Hanim Binti Hairudin (17184077) <br>
+                 4. Ahmad Izzman bin Mohd Sharfuddin (17066700) <br><br>
 <table>
   <tr>
     <th>Team Role</th>
@@ -34,9 +34,9 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
     <td>Norfarhana Hanim Hairudin</td>
    </tr>
 </table>
-
-•	Project planning <br>
-        Gantt Chart, Risk Management (optional)
+<br>
+•	Project planning <br> 
+        Gantt Chart, Risk Management (optional) <br><br>
 
 •	Selection of development tool <br>
        
@@ -52,6 +52,8 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
         make it easier to get excellent documentation.
 
 •	Progress of project <br>
+        ![1_mk1-6aYaf_Bes1E3Imhc0A](https://user-images.githubusercontent.com/65383008/82350581-1df52680-9a2e-11ea-8d37-3a8d84b7c681.jpeg)
+
 
 •	Program design <br>
         SDLC requirement, Flowchart
