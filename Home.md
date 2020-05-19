@@ -36,8 +36,9 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
 </table>
 <br>
 •	Project planning <br> 
-![gantt-chart](https://user-images.githubusercontent.com/65383008/82352503-ac6aa780-9a30-11ea-8178-e68c994f5fbc.JPG)
-        Gantt Chart, Risk Management (optional) <br>
+      
+      
+  ![Capture](https://user-images.githubusercontent.com/65383008/82352888-39156580-9a31-11ea-9923-d5df1bb4cfdf.PNG)
 
 •	Selection of development tool <br>
        
@@ -54,7 +55,6 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
 
 •	Progress of project <br>
         ![1_mk1-6aYaf_Bes1E3Imhc0A](https://user-images.githubusercontent.com/65383008/82350581-1df52680-9a2e-11ea-8d37-3a8d84b7c681.jpeg)
-
 
 •	Program design <br>
         SDLC requirement, Flowchart <br><br>
