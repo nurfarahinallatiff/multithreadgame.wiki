@@ -40,7 +40,7 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
 
 •	Selection of development tool <br>
        
-        *1. Netbeans IDE *
+        *1. Netbeans IDE*
         The IDE is where most developers spend the majority of their day working. It serves as a combination code 
         editor and debugging interface. The IDE is also an integration point for many other types of tools. 
         
