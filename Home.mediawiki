@@ -36,7 +36,7 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
 </table>
 
 •	Project planning <br>
-        Gantt Chart? 
+        Gantt Chart, Risk Management (optional)
 
 •	Selection of development tool <br>
        
@@ -54,7 +54,7 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
 •	Progress of project <br>
 
 •	Program design <br>
-        Flowchart & Pseudocode
+        SDLC requirement, Flowchart
 •	Issues encountered and solutions <br>
         Not enough time - make a schedule
         Not familiar with the codes - ask lecturers     
