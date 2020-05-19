@@ -59,6 +59,6 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
         SDLC requirement, Flowchart <br><br>
 •	Issues encountered and solutions <br>
         Not enough time - make a schedule <br>
-        Not familiar with the codes - ask lecturers <br><br>  
+        Not familiar with the codes - ask lecturers <br> 
 •	Short demo video of the partially done program (< 1 minutes)
 
