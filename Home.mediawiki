@@ -14,10 +14,16 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
   </tr>
   <tr>
     <td>Team Leader</td>
-    <td>Software Developer</td>
-    <td>Software Tester</td>
-    <td>Document Controller</td>
   </tr>
+  <tr>
+    <td>Software Developer</td>
+   </tr>
+  <tr>
+    <td>Software Tester</td>
+   </tr>
+  <tr>
+    <td>Document Controller</td>
+   </tr>
 </table>
 
 
