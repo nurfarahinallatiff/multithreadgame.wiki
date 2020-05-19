@@ -25,9 +25,13 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
    </tr>
   <tr>
     <td>Software Tester</td>
+    <td>Performing automated and manual tests to make sure the software created is fit for purpose</td>
+    <td>Nur Fatin Najihah Yaakop, Norfarhana Hanim Hairudin</td>
    </tr>
   <tr>
     <td>Document Controller</td>
+    <td>Managing time of developement process and review the documentation</td>
+    <td>Norfarhana Hanim Hairudin</td>
    </tr>
 </table>
 
