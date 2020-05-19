@@ -9,7 +9,7 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
                  4. Ahmad Izzman bin Mohd Sharfuddin (17066700) 
 
 •	Project planning <br>
-        Gant Chart? 
+        Gantt Chart? 
 •	Selection of development tool <br>
         Netbeans IDE 
         The IDE is where most developers spend the majority of their day working. It serves as a combination code editor 
