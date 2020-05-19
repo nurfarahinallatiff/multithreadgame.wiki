@@ -46,7 +46,8 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
         
         2. GitHub
         GitHub provides a Web-based graphical interface. It is also provide access control and several collaboration 
-        features such as wikis. 
+        features such as wikis and issue tracker that makes it easy to include more in-depth documentation and get 
+        feedback about the project. GitHub also make it easier to get excellent documentation.
 
 •	Progress of project <br>
 
