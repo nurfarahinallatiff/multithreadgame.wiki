@@ -35,8 +35,6 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
    </tr>
 </table>
 
-
-
 •	Project planning <br>
         Gantt Chart? 
 •	Selection of development tool <br>
