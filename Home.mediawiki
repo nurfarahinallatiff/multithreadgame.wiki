@@ -41,13 +41,14 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
 •	Selection of development tool <br>
        
         1. Netbeans IDE
-        The IDE is where most developers spend the majority of their day working. It serves as a combination code 
-        editor and debugging interface. The IDE is also an integration point for many other types of tools. 
+        The IDE is where most developers spend the majority of their day working. It serves as a combination 
+        code editor and debugging interface. The IDE is also an integration point for many other types of tools. 
         
         2. GitHub
-        GitHub provides a Web-based graphical interface. It is also provide access control and several collaboration 
-        features such as wikis and issue tracker that makes it easy to include more in-depth documentation and get 
-        feedback about the project. GitHub also make it easier to get excellent documentation.
+        GitHub provides a Web-based graphical interface. It is also provide access control and several 
+        collaboration features such as wikis and issue tracker that makes it easy to include more in-depth 
+        documentation and get feedback about the project. GitHub also make it easier to get excellent 
+        documentation.
 
 •	Progress of project <br>
 
