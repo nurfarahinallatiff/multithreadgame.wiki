@@ -36,7 +36,8 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
 </table>
 <br>
 •	Project planning <br> 
-        Gantt Chart, Risk Management (optional) <br><br>
+![gantt-chart](https://user-images.githubusercontent.com/65383008/82352503-ac6aa780-9a30-11ea-8178-e68c994f5fbc.JPG)
+        Gantt Chart, Risk Management (optional) <br>
 
 •	Selection of development tool <br>
        
