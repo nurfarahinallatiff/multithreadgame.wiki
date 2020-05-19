@@ -11,12 +11,17 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
   <tr>
     <th>Team Role</th>
     <th>Responsibility</th>
+    <th>Task assigned to</th>
   </tr>
   <tr>
     <td>Team Leader</td>
+    <td>Manages and lead a group project</td>
+    <td>Ahmad Afiq Mohd Fikri</td>
   </tr>
   <tr>
     <td>Software Developer</td>
+    <td>Designing, implementing and managing the programs of the project</td>
+    <td>Ahmad Izzman Mohd Sharfuddin, Nur Farahin Al Latiff</td>
    </tr>
   <tr>
     <td>Software Tester</td>
