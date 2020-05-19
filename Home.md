@@ -1,12 +1,13 @@
 Welcome to the multithreadgame wiki!
 
 Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br><br>
-•	Group/team formation, responsibility and contribution of each member <br><br>
-        Team Leader: <br> Ahmad Afiq Mohd Fikri (17109606) <br><br>
-        Members:<br> 1. Nur Fatin Najihah Yaakop (17193387) <br>
-                 2. Nur Farahin Binti Al Latiff (17172226) <br>
-                 3. Norfarhana Hanim Binti Hairudin (17184077) <br>
-                 4. Ahmad Izzman bin Mohd Sharfuddin (17066700) <br><br>
+•	Group/team formation, responsibility and contribution of each member <br>
+        
+        Team Leader: Ahmad Afiq Mohd Fikri (17109606) 
+        Members: 1. Nur Fatin Najihah Yaakop (17193387) 
+                 2. Nur Farahin Binti Al Latiff (17172226) 
+                 3. Norfarhana Hanim Binti Hairudin (17184077) 
+                 4. Ahmad Izzman bin Mohd Sharfuddin (17066700) 
 <table>
   <tr>
     <th>Team Role</th>
