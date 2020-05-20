@@ -57,6 +57,11 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
 
 •	Progress of project <br>
         
+        1. We have formed a group of 5 for the Concurrent Programming 
+           project.
+        2. We have discussed about the requirement of the project and 
+           task distribution for the project. 
+        3. Flowchart has been created to show the flow of the project. 
 
 •	Program design <br>
         [Picture if the flowchart](https://lh3.googleusercontent.com/B87LNo9IxQG-xotXDdjCrb4SlwTyEVB-ENGV8Ju_ayoVS2ac1XyTTTP9y6xkWO8r70QGvhCpxhS64h7NTLNmVh-bo3NyoZBoCqSbY9-6GAQ0e6ORQkCdpz_RTMGARN21VG8faZciJ84pMAxqH9GgjKheQUbH8OT7EDeu2JMTPYJTkLO2nN8PTDV7Qk9zoHyxeg2hB_4G7cG6fSyfXfAw0g6w3m2W-tBoHFqaSg9C4tLianCxjZFBHcKRfeA-XRRDK7_Fx5KzghZmEzHmiYQSEcNcB-nXwuzmqxQTtM09bSVuooe7A5DP4EwKlLlBP7ibqeryonrz4_tO-BK9C9buLvdOZ9v07n1pT9Vr58xG6D7nKB8usfoNrkr4NjYDEZYtrbeCB27yVej5X7XO6rqkfB0NMTCFhs956HAwJokHrK6oLjMsa8tVv1XfyKQtpIv5ttW6GhrMv3RoH1X3Ly56-z4IUZWmOCRAStzEi0k-ZU-zXZ8e3ynAONeAAnw3CIK3qTIVg4B8juMYR9k6B-N355Ok3l3bq1_OXp9akoFtLmPrEPAiwaBXxNW_n7jHJ8Sgk7bHqOFcK-jwXkVTgHRoY0U5mD3zjVET6CD2wFHCSggMgSlTCfqaPKDnb4MSdQVmKzCoRwyWS2kPYDRo0yg4pFeUDRmbgdU-W1xpzn6_lG89BlW6NEqZ_P-lVW440A=w625-h770-no?authuser=0) <br><br>
