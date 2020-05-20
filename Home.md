@@ -1,6 +1,5 @@
 Welcome to the multithreadgame wiki!
-
-Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br><br>
+<br><br>
 •	Group/team formation, responsibility and contribution of each member <br>
         
         Team Leader: Ahmad Afiq Mohd Fikri (17109606) 
@@ -59,8 +58,8 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
         
         1. We have formed a group of 5 for the Concurrent Programming 
            project.
-        2. We have discussed about the requirement of the project and 
-           task distribution for the project. 
+        2. We have discussed about the requirement and task 
+           distribution for the project. 
         3. Flowchart has been created to show the flow of the project. 
 
 •	Program design <br>
