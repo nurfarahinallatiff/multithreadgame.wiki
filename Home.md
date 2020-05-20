@@ -61,7 +61,24 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
 •	Program design <br>
         [Picture if the flowchart](https://lh3.googleusercontent.com/B87LNo9IxQG-xotXDdjCrb4SlwTyEVB-ENGV8Ju_ayoVS2ac1XyTTTP9y6xkWO8r70QGvhCpxhS64h7NTLNmVh-bo3NyoZBoCqSbY9-6GAQ0e6ORQkCdpz_RTMGARN21VG8faZciJ84pMAxqH9GgjKheQUbH8OT7EDeu2JMTPYJTkLO2nN8PTDV7Qk9zoHyxeg2hB_4G7cG6fSyfXfAw0g6w3m2W-tBoHFqaSg9C4tLianCxjZFBHcKRfeA-XRRDK7_Fx5KzghZmEzHmiYQSEcNcB-nXwuzmqxQTtM09bSVuooe7A5DP4EwKlLlBP7ibqeryonrz4_tO-BK9C9buLvdOZ9v07n1pT9Vr58xG6D7nKB8usfoNrkr4NjYDEZYtrbeCB27yVej5X7XO6rqkfB0NMTCFhs956HAwJokHrK6oLjMsa8tVv1XfyKQtpIv5ttW6GhrMv3RoH1X3Ly56-z4IUZWmOCRAStzEi0k-ZU-zXZ8e3ynAONeAAnw3CIK3qTIVg4B8juMYR9k6B-N355Ok3l3bq1_OXp9akoFtLmPrEPAiwaBXxNW_n7jHJ8Sgk7bHqOFcK-jwXkVTgHRoY0U5mD3zjVET6CD2wFHCSggMgSlTCfqaPKDnb4MSdQVmKzCoRwyWS2kPYDRo0yg4pFeUDRmbgdU-W1xpzn6_lG89BlW6NEqZ_P-lVW440A=w625-h770-no?authuser=0) <br><br>
 •	Issues encountered and solutions <br>
-        Not enough time - make a schedule <br>
-        Not familiar with the codes - ask lecturers <br><br> 
+<table>
+  <tr>
+    <th>Issue encountered</th>
+    <th>Solution</th>
+  </tr>
+  <tr>
+    <td>There is not enough time to focus on the project as there are a lot of assignment from other subject to do.</td>
+    <td>Plan a schedule in order for the team members to use their time wisely and efficiently.</td>
+  </tr>
+  <tr>
+    <td>Group discussion cannot be done face to face during this semester.</td>
+    <td>Discuss about the project with team members through online meeting and WhatsApp.</td>
+   </tr>
+  <tr>
+    <td>Some of the team members did not understand about the flow of the multi-thread game.</td>
+    <td>Ask team member who understands the flow of the game to explain in more detail or consult with the lecturer. </td>
+   </tr>
+</table>
+<br> 
 •	Short demo video of the partially done program (< 1 minutes)
 
