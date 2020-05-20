@@ -58,7 +58,7 @@ Interim assessments through wiki (Weeks 9 and 12) – 8 % each (Total = 16%) <br
         ![1_mk1-6aYaf_Bes1E3Imhc0A](https://user-images.githubusercontent.com/65383008/82350581-1df52680-9a2e-11ea-8d37-3a8d84b7c681.jpeg)
 
 •	Program design <br>
-        SDLC requirement, Flowchart <br><br>
+        ![](file:///C:/Users/Ahmad%20Afiq/Pictures/Screenshots/Concurrent%20Game%20Flowchart.PNG) <br><br>
 •	Issues encountered and solutions <br>
         Not enough time - make a schedule <br>
         Not familiar with the codes - ask lecturers <br><br> 
