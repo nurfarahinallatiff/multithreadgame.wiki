@@ -63,7 +63,7 @@ Welcome to the multithreadgame wiki!
         3. Flowchart has been created to show the flow of the project. 
 
 •	Program design <br>
-        ![Picture of Flowchart](https://photos.app.goo.gl/XpU3JFiVSKcMJpw9A) <br><br>
+        [Link to Flowchart](https://drive.google.com/open?id=1luBQDTRhx_yNAkRn7WZExJTQ1ziLJtKz) <br><br>
 •	Issues encountered and solutions <br>
 <table>
   <tr>
