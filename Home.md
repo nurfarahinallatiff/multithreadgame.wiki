@@ -61,6 +61,7 @@ Welcome to the multithreadgame wiki!
         2. We have discussed about the requirement and task 
            distribution for the project. 
         3. Flowchart has been created to show the flow of the project. 
+        4. Starting with the developing of the multithreadgame.
 
 •	Program design <br>
         [Link to Flowchart](https://drive.google.com/open?id=1luBQDTRhx_yNAkRn7WZExJTQ1ziLJtKz) <br><br>
