@@ -64,10 +64,10 @@ Welcome to the multithreadgame wiki!
         4. After that, the development of the multithreadgame is started.
         5. Firstly, the main method of the code is configured to run the thread.
         6. Later on, the node is configured to coordinate each row and collumn.
-        7. The coordinate of the thread are being generated at random and is stored using a separate function.
+        7. The coordinate of the thread are being generated at random and is stored using linked list.
         8. To ensure that each coordinate is unique, once it is generated it will be compared to the previous coordinates.
         9. Then, the unique coordinates are being set to complete an edge.
-        10. Later on, the edges to be displayed is configured.
+        10. Later on, the completed edges are stored also using linked list and are displayed.
 
 
 
