@@ -62,6 +62,10 @@ Welcome to the multithreadgame wiki!
            among the group memebrs. 
         3. The flowchart is created to show the flow of the project. 
         4. After that, the development of the multithreadgame is started.
+        5. Firstly, the main method of the code is configured to run the thread.
+        6. The node of the thread are being generated at random.
+        7. Then, the node is being set to complete an edge.
+
 
 •	Program design <br>
         [Link to Flowchart](https://drive.google.com/open?id=1luBQDTRhx_yNAkRn7WZExJTQ1ziLJtKz) <br><br>
