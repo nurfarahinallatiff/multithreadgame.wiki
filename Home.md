@@ -56,12 +56,12 @@ Welcome to the multithreadgame wiki!
 
 •	Progress of project <br>
         
-        1. We have formed a group of 5 for the Concurrent Programming 
+        1. We have formed a group of 5 members for our Concurrent Programming 
            project.
-        2. We have discussed about the requirement and task 
-           distribution for the project. 
-        3. Flowchart has been created to show the flow of the project. 
-        4. Starting with the developing of the multithreadgame.
+        2. We have discussed about the requirements of the project and distributed tasks 
+           among the group memebrs. 
+        3. The flowchart is created to show the flow of the project. 
+        4. After that, the development of the multithreadgame is started.
 
 •	Program design <br>
         [Link to Flowchart](https://drive.google.com/open?id=1luBQDTRhx_yNAkRn7WZExJTQ1ziLJtKz) <br><br>
