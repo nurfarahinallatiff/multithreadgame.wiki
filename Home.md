@@ -38,7 +38,7 @@ Welcome to the multithreadgame wiki!
 •	Project planning <br> 
       
       
-  ![Capture](https://user-images.githubusercontent.com/65383008/82472201-637f2580-9afa-11ea-8154-31c08f0a706e.PNG)
+  ![image](https://user-images.githubusercontent.com/65383008/85400914-bcbff600-b58b-11ea-9d54-b84c2b0cf86f.png)
 
 
 •	Selection of development tool <br>
