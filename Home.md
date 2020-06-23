@@ -66,7 +66,7 @@ Welcome to the multithreadgame wiki!
         6. Later on, the node is configured to coordinate each row and collumn.
         7. The coordinate of the thread are being generated at random and is stored using linked list.
         8. To ensure that each coordinate is unique, once it is generated it will be compared to the previous coordinates.
-        9. Then, the unique coordinates are being display as the ouput and are set to complete an edge.
+        9. Then, the unique coordinates are being display as the ouput and are set as a pair to complete an edge.
         10. The completed edges are also stored using linked list and are displayed as the output.
 
 
