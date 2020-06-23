@@ -91,6 +91,8 @@ Welcome to the multithreadgame wiki!
    <tr>
     <td>Debugging the code.</td>
     <td>Try to understand why they happened by start reproducing them or get help from other team member. </td>
+   </tr>
+   <tr>
     <td>Low communication between team members<td>
     <td>In which has created some issues and misunderstandings between us.<td>
    </tr>
