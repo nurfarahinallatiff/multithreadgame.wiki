@@ -93,8 +93,8 @@ Welcome to the multithreadgame wiki!
     <td>Try to understand why they happened by start reproducing them or get help from other team member. </td>
    </tr>
    <tr>
-    <td>Low communication between team members<td>
-    <td>In which has created some issues and misunderstandings between us.<td>
+    <td>Low communication between team members</td>
+    <td>In which has created some issues and misunderstandings between us.</td>
    </tr>
 </table>
 <br> 
