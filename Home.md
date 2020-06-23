@@ -83,6 +83,10 @@ Welcome to the multithreadgame wiki!
     <td>Some of the team members did not understand about the flow of the multi-thread game.</td>
     <td>Ask team member who understands the flow of the game to explain in more detail or consult with the lecturer. </td>
    </tr>
+   <tr>
+    <td>Debugging the code.</td>
+    <td>Try to understand why they happened by start reproducing them or get help from other team member. </td>
+   </tr>
 </table>
 <br> 
 •	Short demo video of the partially done program (< 1 minutes)
